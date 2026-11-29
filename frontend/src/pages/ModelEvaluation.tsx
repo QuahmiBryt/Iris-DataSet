@@ -445,7 +445,7 @@ function ModelEvaluation() {
                   />
                   <Tooltip
                     contentStyle={DARK_TOOLTIP_STYLE}
-                    formatter={(val) => [
+                    formatter={(val: any) => [
                       typeof val === "number" ? val.toFixed(4) : String(val ?? ""),
                       "Importance",
                     ]}
@@ -505,7 +505,7 @@ function ModelEvaluation() {
                 />
                 <Tooltip
                   contentStyle={DARK_TOOLTIP_STYLE}
-                  formatter={(val) => [
+                  formatter={(val: any) => [
                     typeof val === "number"
                       ? `${val.toFixed(2)}%`
                       : String(val ?? ""),
