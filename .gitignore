@@ -1,5 +1,5 @@
-# Virtual Environment
-backend/venv/
+# Local backend environment
+backend/
 venv/
 ENV/
 env/
