@@ -8,6 +8,13 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 import io
+import sys
+from pathlib import Path
+
+# Ensure local api modules can be imported in serverless environments
+api_dir = str(Path(__file__).resolve().parent)
+if api_dir not in sys.path:
+    sys.path.insert(0, api_dir)
 
 from data_handler import DataHandler
 from ml_engine import MLEngine, ALGORITHM_DEFAULTS
